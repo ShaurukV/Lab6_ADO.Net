@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClassBikeLibrary/ClassBikeLibrary.csproj" />
+  <Project Path="Lab6_ADO.Net/Lab6_ADO.Net.csproj" />
+</Solution>
